@@ -82,7 +82,7 @@ def wiki_article(title, project="en.wikipedia"):
     return out
 
 
-def wiki_risers(days_recent=7, days_base=28, keep=60):
+def wiki_risers(days_recent=7, days_base=28, keep=50):
     """Articles from the daily top-1000 lists whose last-7-day views jump vs the prior 28 days."""
     skip = ("Main_Page", "Special:", "Wikipedia:", "Portal:", "File:", "Help:", "Category:", "Template:", "Talk:", "User:")
     recent, base = {}, {}
@@ -124,15 +124,23 @@ def google_trends(keywords):
         err("pytrends import", e)
         return out
     try:
-        py = TrendReq(hl="en-US", tz=0, timeout=(10, 30), retries=2, backoff_factor=1.5,
-                      requests_args={"headers": {"User-Agent": UA}})
+        py = TrendReq(hl="en-US", tz=0, timeout=(10, 30))  # retries=0: pytrends' Retry args break on urllib3 2.x
     except Exception as e:
         err("pytrends init", e)
         return out
     for kw in keywords:
         try:
-            py.build_payload([kw], timeframe="today 12-m")
-            df = py.interest_over_time()
+            df = None
+            for attempt in range(2):
+                try:
+                    py.build_payload([kw], timeframe="today 12-m")
+                    df = py.interest_over_time()
+                    break
+                except Exception as e:
+                    if attempt == 0 and "429" in str(e):
+                        time.sleep(45)
+                        continue
+                    raise
             if df is None or df.empty:
                 out[kw] = {"status": "empty"}
                 continue
@@ -179,7 +187,11 @@ def reddit(subs):
                 r = S.get(f"https://oauth.reddit.com/r/{sub}/about", timeout=30,
                           headers={"Authorization": f"bearer {tok}", "User-Agent": UA})
             else:
-                r = S.get(f"https://www.reddit.com/r/{sub}/about.json", timeout=30)
+                for host in ("www.reddit.com", "old.reddit.com", "api.reddit.com"):
+                    path = f"/r/{sub}/about" + ("" if host == "api.reddit.com" else ".json")
+                    r = S.get(f"https://{host}{path}", timeout=30)
+                    if r.status_code != 403:
+                        break
             if r.status_code in (403, 404):
                 out[sub] = {"status": f"http_{r.status_code}"}
                 if r.status_code == 403:

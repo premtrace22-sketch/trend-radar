@@ -1,15 +1,135 @@
 {
-  "_doc": "One entry per radar trend. wiki = English Wikipedia article titles (underscores), trends = Google Trends keywords (worldwide), reddit = subreddit names without r/. Edit freely; the workflow reads this file every run.",
-  "trends": [
-    {"id": "tcg-bandai", "wiki": ["One_Piece_Card_Game", "Riftbound", "Bandai_Namco_Holdings"], "trends": ["one piece card game", "riftbound"], "reddit": ["OnePieceTCG", "riftboundtcg"]},
-    {"id": "saucony-www", "wiki": ["Saucony"], "trends": ["saucony"], "reddit": ["RunningShoeGeeks"]},
-    {"id": "smart-glasses", "wiki": ["Ray-Ban_Meta", "Smartglasses", "Android_XR"], "trends": ["smart glasses", "ray ban meta"], "reddit": ["RaybanMeta", "smartglasses"]},
-    {"id": "tokenized-collectibles", "wiki": [], "trends": ["collector crypt", "courtyard cards"], "reddit": []},
-    {"id": "peptides", "wiki": ["BPC-157", "Peptide_therapeutics"], "trends": ["bpc 157", "peptides"], "reddit": ["Peptides"]},
-    {"id": "compact-cameras", "wiki": ["Fujifilm_X100VI", "Fujifilm_X100_series"], "trends": ["digicam", "fujifilm x100vi"], "reddit": ["fujifilm", "digicam"]},
-    {"id": "pokemon-modern", "wiki": ["Pokémon_Trading_Card_Game"], "trends": ["pokemon cards"], "reddit": ["PokemonTCG", "pokemoncardcollectors"]},
-    {"id": "chinese-ip-toys", "wiki": ["Labubu", "Pop_Mart"], "trends": ["labubu"], "reddit": ["Labubu", "popmart"]},
-    {"id": "matcha", "wiki": ["Matcha"], "trends": ["matcha"], "reddit": ["matcha"]},
-    {"id": "hyperliquid", "wiki": ["Hyperliquid"], "trends": ["hyperliquid"], "reddit": ["HyperliquidX"]}
-  ]
+ "_doc": "One entry per radar trend. wiki = English Wikipedia article titles (underscores), trends = Google Trends keywords (worldwide), reddit = subreddit names without r/. Edit freely; the workflow reads this file every run.",
+ "trends": [
+  {
+   "id": "tcg-bandai",
+   "wiki": [
+    "One_Piece_Card_Game",
+    "Riftbound",
+    "Bandai_Namco_Holdings"
+   ],
+   "trends": [
+    "one piece card game",
+    "riftbound"
+   ],
+   "reddit": [
+    "OnePieceTCG",
+    "riftboundtcg"
+   ]
+  },
+  {
+   "id": "saucony-www",
+   "wiki": [
+    "Saucony"
+   ],
+   "trends": [
+    "saucony"
+   ],
+   "reddit": [
+    "RunningShoeGeeks"
+   ]
+  },
+  {
+   "id": "smart-glasses",
+   "wiki": [
+    "Ray-Ban_Meta",
+    "Smartglasses",
+    "Android_XR"
+   ],
+   "trends": [
+    "smart glasses",
+    "ray ban meta"
+   ],
+   "reddit": [
+    "RaybanMeta",
+    "smartglasses"
+   ]
+  },
+  {
+   "id": "tokenized-collectibles",
+   "wiki": [],
+   "trends": [
+    "collector crypt",
+    "courtyard cards"
+   ],
+   "reddit": []
+  },
+  {
+   "id": "peptides",
+   "wiki": [
+    "BPC-157",
+    "Peptide_therapeutics"
+   ],
+   "trends": [
+    "bpc 157",
+    "peptides"
+   ],
+   "reddit": [
+    "Peptides"
+   ]
+  },
+  {
+   "id": "compact-cameras",
+   "wiki": [
+    "Fujifilm_X100VI"
+   ],
+   "trends": [
+    "digicam",
+    "fujifilm x100vi"
+   ],
+   "reddit": [
+    "fujifilm",
+    "digicam"
+   ]
+  },
+  {
+   "id": "pokemon-modern",
+   "wiki": [
+    "Pokémon_Trading_Card_Game"
+   ],
+   "trends": [
+    "pokemon cards"
+   ],
+   "reddit": [
+    "PokemonTCG",
+    "pokemoncardcollectors"
+   ]
+  },
+  {
+   "id": "chinese-ip-toys",
+   "wiki": [
+    "Labubu",
+    "Pop_Mart"
+   ],
+   "trends": [
+    "labubu"
+   ],
+   "reddit": [
+    "Labubu",
+    "popmart"
+   ]
+  },
+  {
+   "id": "matcha",
+   "wiki": [
+    "Matcha"
+   ],
+   "trends": [
+    "matcha"
+   ],
+   "reddit": [
+    "matcha"
+   ]
+  },
+  {
+   "id": "hyperliquid",
+   "wiki": [],
+   "trends": [
+    "hyperliquid"
+   ],
+   "reddit": [
+    "HyperliquidX"
+   ]
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "as_of": "2026-11-30",
- "generated_utc": "2026-12-01T14:18:15Z",
+ "generated_utc": "2026-12-01T14:25:38Z",
  "notes": {
   "wiki": "windows_28d index 0 = latest 28 days; vs_base = latest window vs mean of windows 3-6",
   "trends": "Google Trends 0-100 weekly, worldwide, 12 months; best effort",
@@ -90,10 +90,46 @@
    },
    "trends": {
     "one piece card game": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      52,
+      70,
+      44,
+      28,
+      27,
+      23,
+      39,
+      23,
+      23,
+      31,
+      21,
+      24
+     ],
+     "last4_avg": 24.8,
+     "prev12_avg": 50.8,
+     "last4_vs_prev12": -0.513,
+     "pct_of_12m_peak": 25
     },
     "riftbound": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      66,
+      66,
+      73,
+      62,
+      60,
+      81,
+      87,
+      73,
+      71,
+      65,
+      49,
+      53
+     ],
+     "last4_avg": 59.5,
+     "prev12_avg": 74.5,
+     "last4_vs_prev12": -0.201,
+     "pct_of_12m_peak": 60
     }
    },
    "reddit": {
@@ -136,7 +172,25 @@
    },
    "trends": {
     "saucony": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      46,
+      51,
+      44,
+      43,
+      40,
+      40,
+      40,
+      41,
+      42,
+      44,
+      54,
+      52
+     ],
+     "last4_avg": 48.0,
+     "prev12_avg": 45.6,
+     "last4_vs_prev12": 0.053,
+     "pct_of_12m_peak": 48
     }
    },
    "reddit": {
@@ -228,10 +282,46 @@
    },
    "trends": {
     "smart glasses": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      31,
+      40,
+      27,
+      18,
+      18,
+      18,
+      18,
+      17,
+      18,
+      20,
+      19,
+      22
+     ],
+     "last4_avg": 19.8,
+     "prev12_avg": 27.3,
+     "last4_vs_prev12": -0.277,
+     "pct_of_12m_peak": 20
     },
     "ray ban meta": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      45,
+      64,
+      52,
+      50,
+      48,
+      47,
+      44,
+      43,
+      48,
+      58,
+      71,
+      76
+     ],
+     "last4_avg": 63.2,
+     "prev12_avg": 50.2,
+     "last4_vs_prev12": 0.259,
+     "pct_of_12m_peak": 63
     }
    },
    "reddit": {
@@ -247,10 +337,46 @@
    "wiki": {},
    "trends": {
     "collector crypt": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      22,
+      21,
+      38,
+      28,
+      19,
+      35,
+      12,
+      27,
+      11,
+      10,
+      14,
+      16
+     ],
+     "last4_avg": 12.8,
+     "prev12_avg": 28.1,
+     "last4_vs_prev12": -0.546,
+     "pct_of_12m_peak": 13
     },
     "courtyard cards": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      59,
+      100,
+      65,
+      46,
+      29,
+      31,
+      27,
+      17,
+      30,
+      17,
+      22,
+      26
+     ],
+     "last4_avg": 23.8,
+     "prev12_avg": 50.0,
+     "last4_vs_prev12": -0.525,
+     "pct_of_12m_peak": 24
     }
    },
    "reddit": {}
@@ -312,7 +438,25 @@
    },
    "trends": {
     "bpc 157": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      70,
+      65,
+      69,
+      58,
+      50,
+      47,
+      52,
+      47,
+      47,
+      43,
+      40,
+      37
+     ],
+     "last4_avg": 41.8,
+     "prev12_avg": 60.5,
+     "last4_vs_prev12": -0.31,
+     "pct_of_12m_peak": 42
     },
     "peptides": {
      "status": "error"
@@ -351,17 +495,50 @@
      "vs_base": -0.16,
      "mom": 0.095,
      "prev_mom": -0.27
-    },
-    "Fujifilm_X100_series": {
-     "status": "not_found"
     }
    },
    "trends": {
     "digicam": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      65,
+      72,
+      92,
+      87,
+      80,
+      78,
+      83,
+      92,
+      89,
+      97,
+      98,
+      100
+     ],
+     "last4_avg": 96.0,
+     "prev12_avg": 81.5,
+     "last4_vs_prev12": 0.178,
+     "pct_of_12m_peak": 96
     },
     "fujifilm x100vi": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      52,
+      48,
+      48,
+      46,
+      44,
+      43,
+      40,
+      42,
+      46,
+      44,
+      53,
+      47
+     ],
+     "last4_avg": 47.5,
+     "prev12_avg": 49.3,
+     "last4_vs_prev12": -0.037,
+     "pct_of_12m_peak": 48
     }
    },
    "reddit": {
@@ -404,7 +581,25 @@
    },
    "trends": {
     "pokemon cards": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      100,
+      86,
+      84,
+      73,
+      64,
+      62,
+      63,
+      69,
+      77,
+      68,
+      71,
+      68
+     ],
+     "last4_avg": 71.0,
+     "prev12_avg": 72.2,
+     "last4_vs_prev12": -0.017,
+     "pct_of_12m_peak": 71
     }
    },
    "reddit": {
@@ -473,7 +668,25 @@
    },
    "trends": {
     "labubu": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      13,
+      13,
+      13,
+      12,
+      13,
+      13,
+      13,
+      12,
+      12,
+      12,
+      12,
+      11
+     ],
+     "last4_avg": 11.8,
+     "prev12_avg": 13.4,
+     "last4_vs_prev12": -0.124,
+     "pct_of_12m_peak": 12
     }
    },
    "reddit": {
@@ -516,7 +729,25 @@
    },
    "trends": {
     "matcha": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      95,
+      92,
+      78,
+      72,
+      69,
+      67,
+      64,
+      64,
+      69,
+      62,
+      61,
+      63
+     ],
+     "last4_avg": 63.8,
+     "prev12_avg": 80.2,
+     "last4_vs_prev12": -0.206,
+     "pct_of_12m_peak": 64
     }
    },
    "reddit": {
@@ -526,37 +757,28 @@
    }
   },
   "hyperliquid": {
-   "wiki": {
-    "Hyperliquid": {
-     "status": "ok",
-     "windows_28d": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      1
-     ],
-     "weekly_last8": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-     ],
-     "last7_vs_prev4w": null,
-     "verdict": "fading",
-     "vs_base": -1.0,
-     "mom": null,
-     "prev_mom": null
-    }
-   },
+   "wiki": {},
    "trends": {
     "hyperliquid": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      36,
+      39,
+      25,
+      23,
+      20,
+      20,
+      25,
+      21,
+      24,
+      29,
+      22,
+      22
+     ],
+     "last4_avg": 24.2,
+     "prev12_avg": 34.1,
+     "last4_vs_prev12": -0.289,
+     "pct_of_12m_peak": 24
     }
    },
    "reddit": {
@@ -742,13 +964,6 @@
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
-   },
-   {
-    "article": "People's_Party_(Spain)",
-    "views_7d": 153645,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
    }
   ],
   "biggest_jumps": [
@@ -926,108 +1141,17 @@
     "avg_week_prior": 2049,
     "ratio": 29.11,
     "new_in_top": false
-   },
-   {
-    "article": "Dermot_Mulroney",
-    "views_7d": 52461,
-    "avg_week_prior": 1893,
-    "ratio": 27.71,
-    "new_in_top": false
-   },
-   {
-    "article": "Tyson_Fury",
-    "views_7d": 115751,
-    "avg_week_prior": 4309,
-    "ratio": 26.86,
-    "new_in_top": false
-   },
-   {
-    "article": "Lacey_Chabert",
-    "views_7d": 53629,
-    "avg_week_prior": 2018,
-    "ratio": 26.58,
-    "new_in_top": false
-   },
-   {
-    "article": "James_Marsden",
-    "views_7d": 88429,
-    "avg_week_prior": 3516,
-    "ratio": 25.15,
-    "new_in_top": false
-   },
-   {
-    "article": "Anthony_Russell_(murderer)",
-    "views_7d": 106446,
-    "avg_week_prior": 4366,
-    "ratio": 24.38,
-    "new_in_top": false
    }
   ]
  },
  "errors": [
   {
-   "where": "wiki_top 2026-11-05",
-   "error": "404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/11/05"
-  },
-  {
-   "where": "trends bpc 157",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends collector crypt",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends courtyard cards",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends digicam",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends fujifilm x100vi",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends hyperliquid",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends labubu",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends matcha",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends one piece card game",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
+   "where": "wiki_top 2026-11-02",
+   "error": "404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/11/02"
   },
   {
    "where": "trends peptides",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends pokemon cards",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends ray ban meta",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends riftbound",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends saucony",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
-  },
-  {
-   "where": "trends smart glasses",
-   "error": "Retry.__init__() got an unexpected keyword argument 'method_whitelist'"
+   "error": "The request failed: Google returned a response with code 429"
   },
   {
    "where": "reddit HyperliquidX",

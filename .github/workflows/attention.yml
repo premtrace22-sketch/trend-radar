@@ -2,7 +2,7 @@ name: attention-probe
 
 on:
   schedule:
-    - cron: "7 16 * * 0"   # Sundays 16:07 UTC, before the Claude Trend Radar run (~18:48 UTC)
+    - cron: "17 9 * * 6"   # Saturdays 09:17 UTC: GitHub can delay scheduled runs by hours, so this leaves a day of slack before the Sunday 19:48 Zurich radar
   workflow_dispatch: {}
 
 permissions:

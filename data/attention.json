@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-05",
- "generated_utc": "2026-12-06T22:51:31Z",
+ "as_of": "2026-12-12",
+ "generated_utc": "2026-12-13T01:13:07Z",
  "notes": {
   "wiki": "windows_28d index 0 = latest 28 days; vs_base = latest window vs mean of windows 3-6",
   "trends": "Google Trends 0-100 weekly, worldwide, 12 months; best effort",
@@ -12,124 +12,124 @@
     "One_Piece_Card_Game": {
      "status": "ok",
      "windows_28d": [
-      1498,
-      1703,
-      1987,
-      2566,
-      2225,
-      2249
+      1472,
+      1637,
+      1873,
+      2589,
+      2246,
+      2178
      ],
      "weekly_last8": [
+      369,
       366,
       342,
       395,
       395,
       394,
       429,
-      419,
-      461
+      419
      ],
-     "last7_vs_prev4w": -0.041,
+     "last7_vs_prev4w": -0.015,
      "verdict": "decelerating",
-     "vs_base": -0.336,
-     "mom": -0.12,
-     "prev_mom": -0.143
+     "vs_base": -0.337,
+     "mom": -0.101,
+     "prev_mom": -0.126
     },
     "Riftbound": {
      "status": "ok",
      "windows_28d": [
-      4714,
-      7060,
-      6833,
-      9423,
-      7503,
-      5319
+      4230,
+      6782,
+      6791,
+      8267,
+      8901,
+      5857
      ],
      "weekly_last8": [
+      908,
       1030,
       1151,
       1141,
       1392,
       1484,
       1808,
-      2098,
-      1670
+      2098
      ],
-     "last7_vs_prev4w": -0.203,
-     "verdict": "fading",
-     "vs_base": -0.352,
-     "mom": -0.332,
-     "prev_mom": 0.033
+     "last7_vs_prev4w": -0.23,
+     "verdict": "decelerating",
+     "vs_base": -0.433,
+     "mom": -0.376,
+     "prev_mom": -0.001
     },
     "Bandai_Namco_Holdings": {
      "status": "ok",
      "windows_28d": [
-      4417,
-      4509,
-      4751,
-      4811,
-      4481,
-      4597
+      4234,
+      4438,
+      4780,
+      4940,
+      4435,
+      4512
      ],
      "weekly_last8": [
+      978,
       1173,
       1066,
       1017,
       1161,
       1031,
       1101,
-      1145,
-      1232
+      1145
      ],
-     "last7_vs_prev4w": 0.098,
+     "last7_vs_prev4w": -0.114,
      "verdict": "decelerating",
-     "vs_base": -0.052,
-     "mom": -0.02,
-     "prev_mom": -0.051
+     "vs_base": -0.093,
+     "mom": -0.046,
+     "prev_mom": -0.072
     }
    },
    "trends": {
     "one piece card game": {
      "status": "ok",
      "weekly_last12": [
-      68,
-      43,
-      27,
-      27,
-      22,
-      38,
+      44,
+      28,
+      28,
       23,
+      39,
+      23,
+      23,
+      30,
+      21,
       22,
-      29,
-      20,
-      22,
-      18
+      21,
+      26
      ],
-     "last4_avg": 22.2,
-     "prev12_avg": 44.4,
-     "last4_vs_prev12": -0.499,
+     "last4_avg": 22.5,
+     "prev12_avg": 42.0,
+     "last4_vs_prev12": -0.464,
      "pct_of_12m_peak": 22
     },
     "riftbound": {
      "status": "ok",
      "weekly_last12": [
-      64,
-      73,
-      63,
-      60,
-      82,
-      81,
       72,
-      71,
-      64,
+      63,
+      59,
+      81,
+      82,
+      68,
+      74,
+      62,
+      48,
       48,
       50,
-      46
+      78
      ],
-     "last4_avg": 52.0,
-     "prev12_avg": 72.2,
-     "last4_vs_prev12": -0.279,
-     "pct_of_12m_peak": 52
+     "last4_avg": 56.0,
+     "prev12_avg": 70.0,
+     "last4_vs_prev12": -0.2,
+     "pct_of_12m_peak": 56
     }
    },
    "reddit": {}
@@ -139,51 +139,51 @@
     "Saucony": {
      "status": "ok",
      "windows_28d": [
-      6394,
-      6695,
-      8144,
-      9309,
-      8828,
-      10967
+      5935,
+      6445,
+      7813,
+      9273,
+      8732,
+      10959
      ],
      "weekly_last8": [
+      1189,
       1515,
       1642,
       1589,
       1648,
       1526,
       1583,
-      1688,
-      1898
+      1688
      ],
-     "last7_vs_prev4w": -0.054,
+     "last7_vs_prev4w": -0.256,
      "verdict": "decelerating",
-     "vs_base": -0.313,
-     "mom": -0.045,
-     "prev_mom": -0.178
+     "vs_base": -0.354,
+     "mom": -0.079,
+     "prev_mom": -0.175
     }
    },
    "trends": {
     "saucony": {
      "status": "ok",
      "weekly_last12": [
-      53,
-      47,
-      43,
-      42,
-      42,
+      48,
+      44,
+      41,
+      41,
       40,
       42,
       41,
       44,
-      56,
-      49,
-      50
+      55,
+      47,
+      43,
+      38
      ],
-     "last4_avg": 49.8,
-     "prev12_avg": 46.2,
-     "last4_vs_prev12": 0.076,
-     "pct_of_12m_peak": 50
+     "last4_avg": 45.8,
+     "prev12_avg": 45.2,
+     "last4_vs_prev12": 0.013,
+     "pct_of_12m_peak": 46
     }
    },
    "reddit": {}
@@ -193,124 +193,124 @@
     "Ray-Ban_Meta": {
      "status": "ok",
      "windows_28d": [
-      1395,
-      1408,
-      1441,
-      1447,
-      5330,
-      14030
+      1244,
+      1424,
+      1475,
+      1401,
+      2983,
+      13193
      ],
      "weekly_last8": [
+      267,
       325,
       316,
       336,
       418,
       272,
       337,
-      397,
-      402
+      397
      ],
-     "last7_vs_prev4w": -0.031,
+     "last7_vs_prev4w": -0.234,
      "verdict": "decelerating",
-     "vs_base": -0.749,
-     "mom": -0.009,
-     "prev_mom": -0.023
+     "vs_base": -0.739,
+     "mom": -0.126,
+     "prev_mom": -0.035
     },
     "Smartglasses": {
      "status": "ok",
      "windows_28d": [
-      6700,
-      4255,
-      5934,
-      5876,
-      5992,
-      5160
+      6916,
+      4412,
+      5737,
+      6028,
+      6160,
+      5220
      ],
      "weekly_last8": [
+      1692,
       2056,
       1352,
       1816,
       1476,
       1013,
       994,
-      929,
-      1319
+      929
      ],
-     "last7_vs_prev4w": 0.454,
+     "last7_vs_prev4w": 0.01,
      "verdict": "steady",
-     "vs_base": 0.167,
-     "mom": 0.575,
-     "prev_mom": -0.283
+     "vs_base": 0.195,
+     "mom": 0.568,
+     "prev_mom": -0.231
     },
     "Android_XR": {
      "status": "ok",
      "windows_28d": [
-      1903,
-      1854,
-      2106,
-      2034,
-      2010,
-      1880
+      1729,
+      1974,
+      2009,
+      2082,
+      1947,
+      1922
      ],
      "weekly_last8": [
+      381,
       446,
       440,
       462,
       555,
       488,
       548,
-      383,
-      435
+      383
      ],
-     "last7_vs_prev4w": -0.083,
-     "verdict": "steady",
-     "vs_base": -0.052,
-     "mom": 0.026,
-     "prev_mom": -0.12
+     "last7_vs_prev4w": -0.199,
+     "verdict": "decelerating",
+     "vs_base": -0.131,
+     "mom": -0.124,
+     "prev_mom": -0.017
     }
    },
    "trends": {
     "smart glasses": {
      "status": "ok",
      "weekly_last12": [
-      43,
-      26,
-      17,
-      17,
-      17,
-      17,
-      17,
-      18,
+      27,
       19,
-      18,
+      17,
+      17,
       19,
-      15
+      17,
+      17,
+      20,
+      20,
+      20,
+      20,
+      24
      ],
-     "last4_avg": 17.8,
-     "prev12_avg": 25.8,
-     "last4_vs_prev12": -0.313,
-     "pct_of_12m_peak": 18
+     "last4_avg": 21.0,
+     "prev12_avg": 25.2,
+     "last4_vs_prev12": -0.168,
+     "pct_of_12m_peak": 21
     },
     "ray ban meta": {
      "status": "ok",
      "weekly_last12": [
-      62,
-      52,
+      55,
       46,
       44,
-      46,
-      43,
+      45,
+      42,
       41,
-      48,
-      56,
+      42,
+      52,
       65,
-      62,
-      48
+      61,
+      55,
+      63
      ],
-     "last4_avg": 57.8,
-     "prev12_avg": 47.8,
-     "last4_vs_prev12": 0.207,
-     "pct_of_12m_peak": 58
+     "last4_avg": 61.0,
+     "prev12_avg": 46.9,
+     "last4_vs_prev12": 0.3,
+     "pct_of_12m_peak": 61
     }
    },
    "reddit": {}
@@ -319,10 +319,46 @@
    "wiki": {},
    "trends": {
     "collector crypt": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      36,
+      30,
+      18,
+      34,
+      17,
+      25,
+      0,
+      16,
+      10,
+      15,
+      12,
+      0
+     ],
+     "last4_avg": 9.2,
+     "prev12_avg": 25.2,
+     "last4_vs_prev12": -0.632,
+     "pct_of_12m_peak": 9
     },
     "courtyard cards": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      65,
+      43,
+      39,
+      33,
+      26,
+      24,
+      30,
+      32,
+      26,
+      25,
+      18,
+      0
+     ],
+     "last4_avg": 17.2,
+     "prev12_avg": 47.8,
+     "last4_vs_prev12": -0.639,
+     "pct_of_12m_peak": 17
     }
    },
    "reddit": {}
@@ -332,80 +368,98 @@
     "BPC-157": {
      "status": "ok",
      "windows_28d": [
-      13133,
-      17913,
-      15830,
-      12049,
-      19136,
-      16680
+      11923,
+      18529,
+      15444,
+      12952,
+      15350,
+      19098
      ],
      "weekly_last8": [
+      2928,
       2678,
       2865,
       3452,
       4138,
       4270,
       6652,
-      3469,
-      3522
+      3469
      ],
-     "last7_vs_prev4w": -0.273,
+     "last7_vs_prev4w": -0.108,
      "verdict": "steady",
-     "vs_base": -0.175,
-     "mom": -0.267,
-     "prev_mom": 0.132
+     "vs_base": -0.241,
+     "mom": -0.357,
+     "prev_mom": 0.2
     },
     "Peptide_therapeutics": {
      "status": "ok",
      "windows_28d": [
-      1406,
-      2783,
-      1908,
-      1889,
-      3210,
-      2008
+      1289,
+      2649,
+      2011,
+      1818,
+      2347,
+      2886
      ],
      "weekly_last8": [
+      313,
       358,
       329,
       289,
       430,
       495,
       1144,
-      580,
-      564
+      580
      ],
-     "last7_vs_prev4w": -0.072,
+     "last7_vs_prev4w": -0.11,
      "verdict": "fading",
-     "vs_base": -0.376,
-     "mom": -0.495,
-     "prev_mom": 0.459
+     "vs_base": -0.431,
+     "mom": -0.513,
+     "prev_mom": 0.317
     }
    },
    "trends": {
     "bpc 157": {
-     "status": "error"
+     "status": "ok",
+     "weekly_last12": [
+      73,
+      59,
+      51,
+      48,
+      53,
+      48,
+      48,
+      42,
+      38,
+      41,
+      43,
+      46
+     ],
+     "last4_avg": 42.0,
+     "prev12_avg": 57.9,
+     "last4_vs_prev12": -0.275,
+     "pct_of_12m_peak": 42
     },
     "peptides": {
      "status": "ok",
      "weekly_last12": [
-      64,
-      52,
-      46,
-      40,
-      39,
-      53,
+      56,
+      47,
       41,
+      42,
+      55,
+      44,
+      38,
+      38,
       37,
+      40,
       36,
-      34,
-      35,
-      32
+      44
      ],
-     "last4_avg": 34.2,
-     "prev12_avg": 50.1,
-     "last4_vs_prev12": -0.316,
-     "pct_of_12m_peak": 34
+     "last4_avg": 39.2,
+     "prev12_avg": 50.9,
+     "last4_vs_prev12": -0.229,
+     "pct_of_12m_peak": 39
     }
    },
    "reddit": {}
@@ -415,72 +469,72 @@
     "Fujifilm_X100VI": {
      "status": "ok",
      "windows_28d": [
-      131,
+      146,
       111,
-      152,
-      163,
-      147,
-      140
+      141,
+      166,
+      142,
+      145
      ],
      "weekly_last8": [
+      40,
       41,
       39,
       26,
       25,
       29,
       30,
-      27,
-      25
+      27
      ],
-     "last7_vs_prev4w": 0.378,
+     "last7_vs_prev4w": 0.221,
      "verdict": "steady",
-     "vs_base": -0.13,
-     "mom": 0.18,
-     "prev_mom": -0.27
+     "vs_base": -0.017,
+     "mom": 0.315,
+     "prev_mom": -0.213
     }
    },
    "trends": {
     "digicam": {
      "status": "ok",
      "weekly_last12": [
-      69,
-      86,
-      82,
-      75,
-      74,
+      90,
+      87,
       79,
-      85,
+      78,
       84,
+      91,
       89,
-      92,
-      93,
-      100
+      95,
+      95,
+      100,
+      99,
+      96
      ],
-     "last4_avg": 93.5,
-     "prev12_avg": 77.0,
-     "last4_vs_prev12": 0.214,
-     "pct_of_12m_peak": 94
+     "last4_avg": 97.5,
+     "prev12_avg": 81.8,
+     "last4_vs_prev12": 0.193,
+     "pct_of_12m_peak": 98
     },
     "fujifilm x100vi": {
      "status": "ok",
      "weekly_last12": [
-      49,
-      49,
-      47,
+      46,
+      45,
+      42,
+      41,
+      39,
+      40,
       45,
       43,
+      50,
+      44,
       41,
-      42,
-      47,
-      45,
-      53,
-      46,
-      45
+      47
      ],
-     "last4_avg": 47.2,
-     "prev12_avg": 48.8,
-     "last4_vs_prev12": -0.032,
-     "pct_of_12m_peak": 47
+     "last4_avg": 45.5,
+     "prev12_avg": 45.8,
+     "last4_vs_prev12": -0.007,
+     "pct_of_12m_peak": 46
     }
    },
    "reddit": {}
@@ -490,51 +544,51 @@
     "Pokémon_Trading_Card_Game": {
      "status": "ok",
      "windows_28d": [
-      21960,
-      22679,
-      26925,
-      27581,
-      28204,
-      23886
+      20255,
+      22879,
+      25304,
+      27671,
+      28921,
+      24142
      ],
      "weekly_last8": [
+      4127,
       5321,
       5366,
       5441,
       5832,
       5489,
       5431,
-      6127,
-      5632
+      6127
      ],
-     "last7_vs_prev4w": -0.038,
+     "last7_vs_prev4w": -0.248,
      "verdict": "decelerating",
-     "vs_base": -0.176,
-     "mom": -0.032,
-     "prev_mom": -0.158
+     "vs_base": -0.236,
+     "mom": -0.115,
+     "prev_mom": -0.096
     }
    },
    "trends": {
     "pokemon cards": {
      "status": "ok",
      "weekly_last12": [
-      85,
-      82,
+      78,
+      68,
+      62,
+      59,
+      60,
+      64,
       72,
+      64,
+      64,
       65,
-      61,
-      63,
-      67,
-      80,
-      67,
-      70,
-      69,
-      75
+      65,
+      100
      ],
-     "last4_avg": 70.2,
-     "prev12_avg": 72.5,
-     "last4_vs_prev12": -0.031,
-     "pct_of_12m_peak": 70
+     "last4_avg": 73.5,
+     "prev12_avg": 68.8,
+     "last4_vs_prev12": 0.069,
+     "pct_of_12m_peak": 74
     }
    },
    "reddit": {}
@@ -544,77 +598,77 @@
     "Labubu": {
      "status": "ok",
      "windows_28d": [
-      22896,
-      23891,
-      25239,
-      36035,
-      32013,
-      29348
+      21133,
+      24218,
+      24054,
+      35719,
+      31773,
+      28874
      ],
      "weekly_last8": [
+      4201,
       5532,
       6583,
       4817,
       5964,
       5580,
       7160,
-      5514,
-      5637
+      5514
      ],
-     "last7_vs_prev4w": -0.036,
-     "verdict": "decelerating",
-     "vs_base": -0.253,
-     "mom": -0.042,
-     "prev_mom": -0.053
+     "last7_vs_prev4w": -0.266,
+     "verdict": "fading",
+     "vs_base": -0.298,
+     "mom": -0.127,
+     "prev_mom": 0.007
     },
     "Pop_Mart": {
      "status": "ok",
      "windows_28d": [
-      7767,
-      6680,
-      6568,
-      6981,
-      7818,
-      7556
+      7319,
+      6780,
+      6393,
+      6880,
+      7822,
+      7402
      ],
      "weekly_last8": [
+      1214,
       1852,
       2882,
       1371,
       1662,
       1643,
       1987,
-      1488,
-      1562
+      1488
      ],
-     "last7_vs_prev4w": -0.02,
+     "last7_vs_prev4w": -0.375,
      "verdict": "steady",
-     "vs_base": 0.074,
-     "mom": 0.163,
-     "prev_mom": 0.017
+     "vs_base": 0.027,
+     "mom": 0.079,
+     "prev_mom": 0.061
     }
    },
    "trends": {
     "labubu": {
      "status": "ok",
      "weekly_last12": [
+      15,
+      13,
       14,
-      13,
-      13,
-      13,
       14,
       15,
       12,
       12,
+      13,
+      13,
       12,
-      12,
-      12,
-      11
+      13,
+      15
      ],
-     "last4_avg": 11.8,
-     "prev12_avg": 13.6,
-     "last4_vs_prev12": -0.135,
-     "pct_of_12m_peak": 12
+     "last4_avg": 13.2,
+     "prev12_avg": 14.0,
+     "last4_vs_prev12": -0.054,
+     "pct_of_12m_peak": 13
     }
    },
    "reddit": {}
@@ -624,51 +678,51 @@
     "Matcha": {
      "status": "ok",
      "windows_28d": [
-      43053,
-      46739,
-      58725,
-      59480,
-      59425,
-      64648
+      38472,
+      46335,
+      56193,
+      60089,
+      60038,
+      65115
      ],
      "weekly_last8": [
+      7897,
       10112,
       10107,
       10356,
       12478,
       10185,
       11342,
-      12330,
-      12882
+      12330
      ],
-     "last7_vs_prev4w": -0.062,
+     "last7_vs_prev4w": -0.266,
      "verdict": "decelerating",
-     "vs_base": -0.289,
-     "mom": -0.079,
-     "prev_mom": -0.204
+     "vs_base": -0.363,
+     "mom": -0.17,
+     "prev_mom": -0.175
     }
    },
    "trends": {
     "matcha": {
      "status": "ok",
      "weekly_last12": [
-      83,
       77,
-      69,
       71,
-      65,
-      64,
-      65,
-      64,
+      66,
+      69,
       61,
-      60,
-      62,
+      64,
+      67,
+      63,
+      66,
+      61,
+      64,
       70
      ],
-     "last4_avg": 63.2,
-     "prev12_avg": 76.1,
-     "last4_vs_prev12": -0.169,
-     "pct_of_12m_peak": 63
+     "last4_avg": 65.2,
+     "prev12_avg": 75.0,
+     "last4_vs_prev12": -0.13,
+     "pct_of_12m_peak": 65
     }
    },
    "reddit": {}
@@ -679,23 +733,23 @@
     "hyperliquid": {
      "status": "ok",
      "weekly_last12": [
-      38,
-      28,
-      23,
-      21,
+      27,
+      26,
+      20,
       20,
       25,
       22,
+      25,
+      28,
       24,
-      29,
       23,
-      22,
-      41
+      21,
+      21
      ],
-     "last4_avg": 28.8,
-     "prev12_avg": 31.2,
-     "last4_vs_prev12": -0.078,
-     "pct_of_12m_peak": 29
+     "last4_avg": 22.2,
+     "prev12_avg": 29.3,
+     "last4_vs_prev12": -0.241,
+     "pct_of_12m_peak": 22
     }
    },
    "reddit": {}
@@ -704,176 +758,106 @@
  "wiki_risers": {
   "new_entrants": [
    {
-    "article": "Shakira_Caine",
-    "views_7d": 1097707,
+    "article": "Killing_of_Jacky_Jie_Cai_Liang",
+    "views_7d": 950034,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Michael_Caine_filmography",
-    "views_7d": 944262,
+    "article": "Eamonn_Holmes",
+    "views_7d": 650665,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Mike_Love",
-    "views_7d": 717619,
+    "article": "Don_McLean",
+    "views_7d": 585522,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Haloti_Ngata",
-    "views_7d": 590074,
+    "article": "Frank_Miller",
+    "views_7d": 475409,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Chi_McBride",
-    "views_7d": 584852,
+    "article": "Primitive_accumulation",
+    "views_7d": 434623,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Patricia_Haines",
-    "views_7d": 550073,
+    "article": "Alan_Jackson",
+    "views_7d": 332151,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Ramayana_(2026_film)",
-    "views_7d": 434479,
+    "article": "Nicky_Hilton",
+    "views_7d": 253083,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Susan_Buffett",
-    "views_7d": 403935,
+    "article": "Kevin_Godley",
+    "views_7d": 218552,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "The_Beach_Boys",
-    "views_7d": 403226,
+    "article": "Harry_McKirdy",
+    "views_7d": 198583,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Shakira_Baksh",
-    "views_7d": 384222,
+    "article": "Presley_Gerber",
+    "views_7d": 196759,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Prairie_madness",
-    "views_7d": 369581,
+    "article": "Sonic_the_Hedgehog_4_(film)",
+    "views_7d": 172662,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "John_Wayne",
-    "views_7d": 320469,
+    "article": "XXXX",
+    "views_7d": 169083,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Star_Wars:_Starfighter",
-    "views_7d": 320250,
+    "article": "James_Rothschild",
+    "views_7d": 169018,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Howard_Graham_Buffett",
-    "views_7d": 314901,
+    "article": "2025_Pahalgam_attack",
+    "views_7d": 164967,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Berkshire_Hathaway",
-    "views_7d": 306447,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Susan_Alice_Buffett",
-    "views_7d": 256270,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Trinity_(2026_TV_series)",
-    "views_7d": 253264,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Priya_Saroj",
-    "views_7d": 249811,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Brian_Wilson",
-    "views_7d": 246241,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Stanley_Caine",
-    "views_7d": 243972,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Peter_Buffett",
-    "views_7d": 229690,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Alberto_Núñez_Feijóo",
-    "views_7d": 223234,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Al_Jardine",
-    "views_7d": 220304,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Pride_and_Prejudice_(2026_TV_series)",
-    "views_7d": 216160,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "People's_Party_(Spain)",
-    "views_7d": 212181,
+    "article": "Punch_(monkey)",
+    "views_7d": 164041,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
@@ -881,194 +865,186 @@
   ],
   "biggest_jumps": [
    {
-    "article": "Michael_Caine",
-    "views_7d": 4454409,
-    "avg_week_prior": 8540,
-    "ratio": 521.56,
+    "article": "Anthony_Joshua",
+    "views_7d": 258441,
+    "avg_week_prior": 4049,
+    "ratio": 63.83,
     "new_in_top": false
    },
    {
-    "article": "Warren_Buffett",
-    "views_7d": 3053846,
-    "avg_week_prior": 6844,
-    "ratio": 446.24,
+    "article": "Mel_Brooks",
+    "views_7d": 125796,
+    "avg_week_prior": 2190,
+    "ratio": 57.45,
     "new_in_top": false
    },
    {
-    "article": "Nidal_Hasan",
-    "views_7d": 775883,
-    "avg_week_prior": 4405,
-    "ratio": 176.15,
+    "article": "The_Game_Awards_2026",
+    "views_7d": 489160,
+    "avg_week_prior": 10286,
+    "ratio": 47.55,
     "new_in_top": false
    },
    {
-    "article": "Vox_(political_party)",
-    "views_7d": 227364,
-    "avg_week_prior": 2063,
-    "ratio": 110.21,
+    "article": "Vithabai_Narayangaonkar",
+    "views_7d": 152724,
+    "avg_week_prior": 3397,
+    "ratio": 44.96,
     "new_in_top": false
    },
    {
-    "article": "Pedro_Sánchez",
-    "views_7d": 182607,
-    "avg_week_prior": 1909,
-    "ratio": 95.67,
+    "article": "Knesset",
+    "views_7d": 104945,
+    "avg_week_prior": 2476,
+    "ratio": 42.39,
     "new_in_top": false
    },
    {
-    "article": "Ricky_Hatton",
-    "views_7d": 128843,
-    "avg_week_prior": 2424,
-    "ratio": 53.15,
+    "article": "Benito_Mussolini",
+    "views_7d": 77347,
+    "avg_week_prior": 2012,
+    "ratio": 38.44,
     "new_in_top": false
    },
    {
-    "article": "Elizabeth_Warren",
-    "views_7d": 102222,
-    "avg_week_prior": 2082,
-    "ratio": 49.09,
+    "article": "Jesse_Eisenberg",
+    "views_7d": 171669,
+    "avg_week_prior": 4592,
+    "ratio": 37.38,
     "new_in_top": false
    },
    {
-    "article": "Emma_Corrin",
-    "views_7d": 242577,
-    "avg_week_prior": 5568,
-    "ratio": 43.57,
+    "article": "Sinéad_O'Connor",
+    "views_7d": 66893,
+    "avg_week_prior": 1844,
+    "ratio": 36.27,
     "new_in_top": false
    },
    {
-    "article": "Mac_Jones",
-    "views_7d": 85856,
-    "avg_week_prior": 2046,
-    "ratio": 41.96,
+    "article": "Godzilla_x_Kong:_Supernova",
+    "views_7d": 144034,
+    "avg_week_prior": 4751,
+    "ratio": 30.32,
     "new_in_top": false
    },
    {
-    "article": "Lisa_Bonet",
-    "views_7d": 185515,
-    "avg_week_prior": 4707,
-    "ratio": 39.41,
+    "article": "Dune_(franchise)",
+    "views_7d": 54449,
+    "avg_week_prior": 1845,
+    "ratio": 29.52,
     "new_in_top": false
    },
    {
-    "article": "Karen_Carpenter",
-    "views_7d": 84578,
-    "avg_week_prior": 2378,
-    "ratio": 35.57,
+    "article": "Luigi_Mangione",
+    "views_7d": 89047,
+    "avg_week_prior": 3081,
+    "ratio": 28.9,
     "new_in_top": false
    },
    {
-    "article": "Deshaun_Watson",
-    "views_7d": 92649,
-    "avg_week_prior": 2623,
-    "ratio": 35.32,
+    "article": "Gukesh_Dommaraju",
+    "views_7d": 59356,
+    "avg_week_prior": 2128,
+    "ratio": 27.9,
     "new_in_top": false
    },
    {
-    "article": "Yaroslav_Amosov",
-    "views_7d": 76131,
-    "avg_week_prior": 2203,
-    "ratio": 34.56,
+    "article": "The_Land_of_Nod_(film)",
+    "views_7d": 69148,
+    "avg_week_prior": 2481,
+    "ratio": 27.87,
     "new_in_top": false
    },
    {
-    "article": "Vithabai_Bhau_Mang_Narayangaonkar",
-    "views_7d": 124226,
-    "avg_week_prior": 4227,
-    "ratio": 29.39,
+    "article": "Patsy_Ramsey",
+    "views_7d": 109716,
+    "avg_week_prior": 4497,
+    "ratio": 24.4,
     "new_in_top": false
    },
    {
-    "article": "Wrestlepalooza_(2026)",
-    "views_7d": 135065,
-    "avg_week_prior": 4695,
-    "ratio": 28.77,
+    "article": "Mike_McDaniel",
+    "views_7d": 78008,
+    "avg_week_prior": 3204,
+    "ratio": 24.35,
     "new_in_top": false
    },
    {
-    "article": "Vanessa_Trump",
-    "views_7d": 58085,
-    "avg_week_prior": 2108,
-    "ratio": 27.55,
+    "article": "FitGirl_Repacks",
+    "views_7d": 44789,
+    "avg_week_prior": 1994,
+    "ratio": 22.47,
     "new_in_top": false
    },
    {
-    "article": "The_Hunchback,_Soul_of_Paris",
-    "views_7d": 57728,
-    "avg_week_prior": 2103,
-    "ratio": 27.45,
+    "article": "Lily-Rose_Depp",
+    "views_7d": 43845,
+    "avg_week_prior": 2026,
+    "ratio": 21.64,
     "new_in_top": false
    },
    {
-    "article": "Sam_Lloyd",
-    "views_7d": 133278,
-    "avg_week_prior": 4892,
-    "ratio": 27.25,
+    "article": "Kedon_Slovis",
+    "views_7d": 135853,
+    "avg_week_prior": 6619,
+    "ratio": 20.52,
     "new_in_top": false
    },
    {
-    "article": "Eetha",
-    "views_7d": 315881,
-    "avg_week_prior": 12217,
-    "ratio": 25.86,
+    "article": "Michael_McDonald_(musician)",
+    "views_7d": 39935,
+    "avg_week_prior": 1946,
+    "ratio": 20.52,
     "new_in_top": false
    },
    {
-    "article": "NXT_TLC:_Tables,_Ladders_&_Chairs_(2026)",
-    "views_7d": 47963,
-    "avg_week_prior": 1906,
-    "ratio": 25.16,
+    "article": "Yashar_(political_party)",
+    "views_7d": 155256,
+    "avg_week_prior": 8056,
+    "ratio": 19.27,
     "new_in_top": false
    },
    {
-    "article": "Lacey_Chabert",
-    "views_7d": 94963,
-    "avg_week_prior": 4079,
-    "ratio": 23.28,
+    "article": "Tarek_El_Moussa",
+    "views_7d": 49715,
+    "avg_week_prior": 2617,
+    "ratio": 19.0,
     "new_in_top": false
    },
    {
-    "article": "Focker_In-Law",
-    "views_7d": 150608,
-    "avg_week_prior": 6873,
-    "ratio": 21.91,
+    "article": "Marlyne_Barrett",
+    "views_7d": 443781,
+    "avg_week_prior": 24944,
+    "ratio": 17.79,
     "new_in_top": false
    },
    {
-    "article": "Dale_Dickey",
-    "views_7d": 50235,
-    "avg_week_prior": 2342,
-    "ratio": 21.45,
+    "article": "Dune_Messiah",
+    "views_7d": 33393,
+    "avg_week_prior": 1880,
+    "ratio": 17.76,
     "new_in_top": false
    },
    {
-    "article": "Afghanistan",
-    "views_7d": 57395,
-    "avg_week_prior": 2802,
-    "ratio": 20.49,
+    "article": "Judd_Trump",
+    "views_7d": 43942,
+    "avg_week_prior": 2494,
+    "ratio": 17.62,
     "new_in_top": false
    },
    {
-    "article": "Jason_Wilcox",
-    "views_7d": 107016,
-    "avg_week_prior": 5313,
-    "ratio": 20.14,
+    "article": "Spider-Man:_Across_the_Spider-Verse",
+    "views_7d": 40567,
+    "avg_week_prior": 2312,
+    "ratio": 17.55,
     "new_in_top": false
    }
   ]
  },
  "errors": [
   {
-   "where": "trends bpc 157",
-   "error": "The request failed: Google returned a response with code 429"
-  },
-  {
-   "where": "trends collector crypt",
-   "error": "The request failed: Google returned a response with code 429"
-  },
-  {
-   "where": "trends courtyard cards",
-   "error": "The request failed: Google returned a response with code 429"
+   "where": "wiki_top 2026-12-12",
+   "error": "404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/12"
   }
  ]
 }

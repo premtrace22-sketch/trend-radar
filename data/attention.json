@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-12",
- "generated_utc": "2026-12-13T01:13:07Z",
+ "as_of": "2026-12-18",
+ "generated_utc": "2026-12-19T15:01:20Z",
  "notes": {
   "wiki": "windows_28d index 0 = latest 28 days; vs_base = latest window vs mean of windows 3-6",
   "trends": "Google Trends 0-100 weekly, worldwide, 12 months; best effort",
@@ -12,124 +12,124 @@
     "One_Piece_Card_Game": {
      "status": "ok",
      "windows_28d": [
-      1472,
-      1637,
-      1873,
-      2589,
-      2246,
-      2178
+      1532,
+      1592,
+      1804,
+      2482,
+      2264,
+      2216
      ],
      "weekly_last8": [
-      369,
+      386,
+      412,
+      357,
+      377,
       366,
-      342,
-      395,
-      395,
-      394,
-      429,
-      419
+      423,
+      392,
+      411
      ],
-     "last7_vs_prev4w": -0.015,
+     "last7_vs_prev4w": 0.021,
      "verdict": "decelerating",
-     "vs_base": -0.337,
-     "mom": -0.101,
-     "prev_mom": -0.126
+     "vs_base": -0.301,
+     "mom": -0.038,
+     "prev_mom": -0.118
     },
     "Riftbound": {
      "status": "ok",
      "windows_28d": [
-      4230,
-      6782,
-      6791,
-      8267,
-      8901,
-      5857
+      4156,
+      5974,
+      7101,
+      7559,
+      9725,
+      6238
      ],
      "weekly_last8": [
-      908,
-      1030,
-      1151,
-      1141,
-      1392,
-      1484,
-      1808,
-      2098
+      961,
+      1049,
+      1087,
+      1059,
+      1303,
+      1315,
+      1504,
+      1852
      ],
-     "last7_vs_prev4w": -0.23,
+     "last7_vs_prev4w": -0.145,
      "verdict": "decelerating",
-     "vs_base": -0.433,
-     "mom": -0.376,
-     "prev_mom": -0.001
+     "vs_base": -0.457,
+     "mom": -0.304,
+     "prev_mom": -0.159
     },
     "Bandai_Namco_Holdings": {
      "status": "ok",
      "windows_28d": [
-      4234,
-      4438,
-      4780,
-      4940,
-      4435,
-      4512
+      4524,
+      4344,
+      4744,
+      4945,
+      4447,
+      4567
      ],
      "weekly_last8": [
-      978,
-      1173,
-      1066,
-      1017,
       1161,
-      1031,
-      1101,
+      1150,
+      1144,
+      1069,
+      1017,
+      1144,
+      1038,
       1145
      ],
-     "last7_vs_prev4w": -0.114,
-     "verdict": "decelerating",
-     "vs_base": -0.093,
-     "mom": -0.046,
-     "prev_mom": -0.072
+     "last7_vs_prev4w": 0.06,
+     "verdict": "steady",
+     "vs_base": -0.032,
+     "mom": 0.041,
+     "prev_mom": -0.084
     }
    },
    "trends": {
     "one piece card game": {
      "status": "ok",
      "weekly_last12": [
-      44,
-      28,
-      28,
-      23,
-      39,
-      23,
-      23,
-      30,
+      40,
+      25,
+      25,
+      20,
+      35,
       21,
-      22,
       21,
-      26
+      27,
+      19,
+      21,
+      19,
+      17
      ],
-     "last4_avg": 22.5,
-     "prev12_avg": 42.0,
-     "last4_vs_prev12": -0.464,
-     "pct_of_12m_peak": 22
+     "last4_avg": 19.0,
+     "prev12_avg": 37.9,
+     "last4_vs_prev12": -0.499,
+     "pct_of_12m_peak": 19
     },
     "riftbound": {
      "status": "ok",
      "weekly_last12": [
       72,
-      63,
-      59,
-      81,
+      64,
+      60,
       82,
-      68,
-      74,
-      62,
-      48,
-      48,
-      50,
-      78
+      85,
+      71,
+      71,
+      64,
+      49,
+      51,
+      49,
+      50
      ],
-     "last4_avg": 56.0,
-     "prev12_avg": 70.0,
-     "last4_vs_prev12": -0.2,
-     "pct_of_12m_peak": 56
+     "last4_avg": 49.8,
+     "prev12_avg": 71.2,
+     "last4_vs_prev12": -0.301,
+     "pct_of_12m_peak": 50
     }
    },
    "reddit": {}
@@ -139,51 +139,51 @@
     "Saucony": {
      "status": "ok",
      "windows_28d": [
-      5935,
-      6445,
-      7813,
-      9273,
-      8732,
-      10959
+      5934,
+      6380,
+      7362,
+      9155,
+      8814,
+      10904
      ],
      "weekly_last8": [
-      1189,
-      1515,
-      1642,
-      1589,
-      1648,
-      1526,
-      1583,
-      1688
+      1375,
+      1401,
+      1567,
+      1591,
+      1656,
+      1607,
+      1521,
+      1596
      ],
-     "last7_vs_prev4w": -0.256,
+     "last7_vs_prev4w": -0.115,
      "verdict": "decelerating",
-     "vs_base": -0.354,
-     "mom": -0.079,
-     "prev_mom": -0.175
+     "vs_base": -0.345,
+     "mom": -0.07,
+     "prev_mom": -0.133
     }
    },
    "trends": {
     "saucony": {
      "status": "ok",
      "weekly_last12": [
-      48,
-      44,
-      41,
+      47,
+      45,
+      39,
+      42,
       41,
       40,
       42,
-      41,
-      44,
-      55,
-      47,
+      45,
+      57,
+      50,
       43,
-      38
+      44
      ],
-     "last4_avg": 45.8,
+     "last4_avg": 48.5,
      "prev12_avg": 45.2,
-     "last4_vs_prev12": 0.013,
-     "pct_of_12m_peak": 46
+     "last4_vs_prev12": 0.072,
+     "pct_of_12m_peak": 48
     }
    },
    "reddit": {}
@@ -193,124 +193,124 @@
     "Ray-Ban_Meta": {
      "status": "ok",
      "windows_28d": [
-      1244,
-      1424,
-      1475,
-      1401,
-      2983,
-      13193
+      1266,
+      1384,
+      1554,
+      1365,
+      1753,
+      11764
      ],
      "weekly_last8": [
-      267,
-      325,
-      316,
-      336,
-      418,
-      272,
-      337,
-      397
+      323,
+      299,
+      338,
+      306,
+      356,
+      398,
+      264,
+      366
      ],
-     "last7_vs_prev4w": -0.234,
+     "last7_vs_prev4w": -0.005,
      "verdict": "decelerating",
-     "vs_base": -0.739,
-     "mom": -0.126,
-     "prev_mom": -0.035
+     "vs_base": -0.692,
+     "mom": -0.085,
+     "prev_mom": -0.109
     },
     "Smartglasses": {
      "status": "ok",
      "windows_28d": [
-      6916,
-      4412,
-      5737,
-      6028,
-      6160,
-      5220
+      6562,
+      5261,
+      4877,
+      6426,
+      6290,
+      5345
      ],
      "weekly_last8": [
-      1692,
-      2056,
-      1352,
-      1816,
-      1476,
-      1013,
-      994,
-      929
+      1297,
+      2127,
+      1826,
+      1312,
+      1893,
+      1382,
+      999,
+      987
      ],
-     "last7_vs_prev4w": 0.01,
+     "last7_vs_prev4w": -0.275,
      "verdict": "steady",
-     "vs_base": 0.195,
-     "mom": 0.568,
-     "prev_mom": -0.231
+     "vs_base": 0.144,
+     "mom": 0.247,
+     "prev_mom": 0.079
     },
     "Android_XR": {
      "status": "ok",
      "windows_28d": [
-      1729,
-      1974,
-      2009,
-      2082,
-      1947,
-      1922
+      1733,
+      2061,
+      1784,
+      2196,
+      1960,
+      1945
      ],
      "weekly_last8": [
-      381,
-      446,
-      440,
-      462,
-      555,
-      488,
-      548,
-      383
+      418,
+      429,
+      465,
+      421,
+      483,
+      541,
+      523,
+      514
      ],
-     "last7_vs_prev4w": -0.199,
-     "verdict": "decelerating",
-     "vs_base": -0.131,
-     "mom": -0.124,
-     "prev_mom": -0.017
+     "last7_vs_prev4w": -0.07,
+     "verdict": "steady",
+     "vs_base": -0.121,
+     "mom": -0.159,
+     "prev_mom": 0.155
     }
    },
    "trends": {
     "smart glasses": {
      "status": "ok",
      "weekly_last12": [
-      27,
+      26,
+      17,
+      17,
+      17,
+      16,
+      17,
+      16,
       19,
-      17,
-      17,
-      19,
-      17,
-      17,
       20,
       20,
       20,
-      20,
-      24
+      20
      ],
-     "last4_avg": 21.0,
-     "prev12_avg": 25.2,
-     "last4_vs_prev12": -0.168,
-     "pct_of_12m_peak": 21
+     "last4_avg": 20.0,
+     "prev12_avg": 24.4,
+     "last4_vs_prev12": -0.181,
+     "pct_of_12m_peak": 20
     },
     "ray ban meta": {
      "status": "ok",
      "weekly_last12": [
-      55,
+      51,
+      47,
+      47,
       46,
-      44,
-      45,
       42,
       41,
-      42,
-      52,
-      65,
-      61,
-      55,
-      63
+      44,
+      54,
+      64,
+      62,
+      56,
+      64
      ],
-     "last4_avg": 61.0,
-     "prev12_avg": 46.9,
-     "last4_vs_prev12": 0.3,
-     "pct_of_12m_peak": 61
+     "last4_avg": 61.5,
+     "prev12_avg": 47.6,
+     "last4_vs_prev12": 0.292,
+     "pct_of_12m_peak": 62
     }
    },
    "reddit": {}
@@ -321,44 +321,44 @@
     "collector crypt": {
      "status": "ok",
      "weekly_last12": [
+      40,
+      27,
+      19,
       36,
-      30,
-      18,
-      34,
-      17,
-      25,
-      0,
-      16,
+      13,
+      23,
       10,
-      15,
+      16,
       12,
-      0
+      17,
+      13,
+      13
      ],
-     "last4_avg": 9.2,
-     "prev12_avg": 25.2,
-     "last4_vs_prev12": -0.632,
-     "pct_of_12m_peak": 9
+     "last4_avg": 13.8,
+     "prev12_avg": 25.6,
+     "last4_vs_prev12": -0.463,
+     "pct_of_12m_peak": 14
     },
     "courtyard cards": {
      "status": "ok",
      "weekly_last12": [
-      65,
-      43,
+      64,
+      37,
       39,
-      33,
-      26,
-      24,
       30,
-      32,
+      24,
       26,
-      25,
+      34,
+      35,
+      26,
+      21,
       18,
-      0
+      20
      ],
-     "last4_avg": 17.2,
-     "prev12_avg": 47.8,
-     "last4_vs_prev12": -0.639,
-     "pct_of_12m_peak": 17
+     "last4_avg": 21.2,
+     "prev12_avg": 46.9,
+     "last4_vs_prev12": -0.547,
+     "pct_of_12m_peak": 21
     }
    },
    "reddit": {}
@@ -368,98 +368,98 @@
     "BPC-157": {
      "status": "ok",
      "windows_28d": [
-      11923,
-      18529,
-      15444,
-      12952,
-      15350,
-      19098
+      12854,
+      18577,
+      15705,
+      12935,
+      13502,
+      19674
      ],
      "weekly_last8": [
-      2928,
-      2678,
-      2865,
-      3452,
-      4138,
-      4270,
-      6652,
-      3469
+      3978,
+      3228,
+      2763,
+      2885,
+      3510,
+      4262,
+      4312,
+      6493
      ],
-     "last7_vs_prev4w": -0.108,
+     "last7_vs_prev4w": 0.285,
      "verdict": "steady",
-     "vs_base": -0.241,
-     "mom": -0.357,
-     "prev_mom": 0.2
+     "vs_base": -0.168,
+     "mom": -0.308,
+     "prev_mom": 0.183
     },
     "Peptide_therapeutics": {
      "status": "ok",
      "windows_28d": [
-      1289,
-      2649,
-      2011,
-      1818,
-      2347,
-      2886
+      1989,
+      2377,
+      2158,
+      1744,
+      2102,
+      3069
      ],
      "weekly_last8": [
-      313,
-      358,
-      329,
-      289,
-      430,
-      495,
-      1144,
-      580
+      945,
+      339,
+      365,
+      340,
+      284,
+      445,
+      647,
+      1001
      ],
-     "last7_vs_prev4w": -0.11,
-     "verdict": "fading",
-     "vs_base": -0.431,
-     "mom": -0.513,
-     "prev_mom": 0.317
+     "last7_vs_prev4w": 1.846,
+     "verdict": "steady",
+     "vs_base": -0.123,
+     "mom": -0.163,
+     "prev_mom": 0.101
     }
    },
    "trends": {
     "bpc 157": {
      "status": "ok",
      "weekly_last12": [
-      73,
-      59,
-      51,
-      48,
-      53,
-      48,
-      48,
-      42,
-      38,
-      41,
+      75,
+      60,
+      52,
+      49,
+      54,
+      49,
+      49,
       43,
-      46
+      39,
+      42,
+      43,
+      40
      ],
-     "last4_avg": 42.0,
-     "prev12_avg": 57.9,
-     "last4_vs_prev12": -0.275,
-     "pct_of_12m_peak": 42
+     "last4_avg": 41.0,
+     "prev12_avg": 59.0,
+     "last4_vs_prev12": -0.305,
+     "pct_of_12m_peak": 41
     },
     "peptides": {
      "status": "ok",
      "weekly_last12": [
-      56,
-      47,
-      41,
-      42,
-      55,
+      58,
+      50,
+      45,
       44,
-      38,
-      38,
-      37,
+      58,
+      45,
+      43,
       40,
-      36,
-      44
+      38,
+      40,
+      38,
+      37
      ],
-     "last4_avg": 39.2,
-     "prev12_avg": 50.9,
-     "last4_vs_prev12": -0.229,
-     "pct_of_12m_peak": 39
+     "last4_avg": 38.2,
+     "prev12_avg": 53.8,
+     "last4_vs_prev12": -0.288,
+     "pct_of_12m_peak": 38
     }
    },
    "reddit": {}
@@ -469,71 +469,71 @@
     "Fujifilm_X100VI": {
      "status": "ok",
      "windows_28d": [
-      146,
-      111,
-      141,
-      166,
-      142,
-      145
+      163,
+      107,
+      123,
+      179,
+      150,
+      130
      ],
      "weekly_last8": [
-      40,
+      37,
+      46,
       41,
       39,
-      26,
+      24,
       25,
-      29,
-      30,
-      27
+      27,
+      31
      ],
-     "last7_vs_prev4w": 0.221,
+     "last7_vs_prev4w": -0.013,
      "verdict": "steady",
-     "vs_base": -0.017,
-     "mom": 0.315,
-     "prev_mom": -0.213
+     "vs_base": 0.12,
+     "mom": 0.523,
+     "prev_mom": -0.13
     }
    },
    "trends": {
     "digicam": {
      "status": "ok",
      "weekly_last12": [
-      90,
       87,
-      79,
-      78,
-      84,
-      91,
-      89,
-      95,
-      95,
-      100,
-      99,
-      96
+      81,
+      76,
+      74,
+      80,
+      86,
+      85,
+      90,
+      90,
+      94,
+      97,
+      100
      ],
-     "last4_avg": 97.5,
-     "prev12_avg": 81.8,
-     "last4_vs_prev12": 0.193,
-     "pct_of_12m_peak": 98
+     "last4_avg": 95.2,
+     "prev12_avg": 77.7,
+     "last4_vs_prev12": 0.226,
+     "pct_of_12m_peak": 95
     },
     "fujifilm x100vi": {
      "status": "ok",
      "weekly_last12": [
-      46,
-      45,
-      42,
-      41,
-      39,
-      40,
+      47,
       45,
       43,
-      50,
-      44,
+      42,
+      40,
       41,
-      47
+      46,
+      44,
+      51,
+      45,
+      43,
+      45
      ],
-     "last4_avg": 45.5,
-     "prev12_avg": 45.8,
-     "last4_vs_prev12": -0.007,
+     "last4_avg": 46.0,
+     "prev12_avg": 46.4,
+     "last4_vs_prev12": -0.009,
      "pct_of_12m_peak": 46
     }
    },
@@ -544,51 +544,51 @@
     "Pokémon_Trading_Card_Game": {
      "status": "ok",
      "windows_28d": [
-      20255,
-      22879,
-      25304,
-      27671,
-      28921,
-      24142
+      20279,
+      22384,
+      24516,
+      27613,
+      28816,
+      25300
      ],
      "weekly_last8": [
-      4127,
-      5321,
-      5366,
-      5441,
-      5832,
-      5489,
-      5431,
-      6127
+      4725,
+      4895,
+      5345,
+      5314,
+      5506,
+      5949,
+      5271,
+      5658
      ],
-     "last7_vs_prev4w": -0.248,
+     "last7_vs_prev4w": -0.103,
      "verdict": "decelerating",
-     "vs_base": -0.236,
-     "mom": -0.115,
-     "prev_mom": -0.096
+     "vs_base": -0.237,
+     "mom": -0.094,
+     "prev_mom": -0.087
     }
    },
    "trends": {
     "pokemon cards": {
      "status": "ok",
      "weekly_last12": [
-      78,
-      68,
+      82,
+      71,
+      65,
       62,
-      59,
-      60,
-      64,
-      72,
-      64,
-      64,
-      65,
-      65,
-      100
+      61,
+      67,
+      78,
+      67,
+      68,
+      68,
+      68,
+      69
      ],
-     "last4_avg": 73.5,
-     "prev12_avg": 68.8,
-     "last4_vs_prev12": 0.069,
-     "pct_of_12m_peak": 74
+     "last4_avg": 68.2,
+     "prev12_avg": 71.9,
+     "last4_vs_prev12": -0.051,
+     "pct_of_12m_peak": 68
     }
    },
    "reddit": {}
@@ -598,76 +598,76 @@
     "Labubu": {
      "status": "ok",
      "windows_28d": [
-      21133,
-      24218,
-      24054,
-      35719,
-      31773,
-      28874
+      22478,
+      23644,
+      23118,
+      35536,
+      29851,
+      30376
      ],
      "weekly_last8": [
-      4201,
-      5532,
-      6583,
-      4817,
-      5964,
-      5580,
-      7160,
-      5514
+      5466,
+      4926,
+      6996,
+      5090,
+      4820,
+      6069,
+      5789,
+      6966
      ],
-     "last7_vs_prev4w": -0.266,
-     "verdict": "fading",
-     "vs_base": -0.298,
-     "mom": -0.127,
-     "prev_mom": 0.007
+     "last7_vs_prev4w": 0.001,
+     "verdict": "steady",
+     "vs_base": -0.244,
+     "mom": -0.049,
+     "prev_mom": 0.023
     },
     "Pop_Mart": {
      "status": "ok",
      "windows_28d": [
-      7319,
-      6780,
-      6393,
-      6880,
-      7822,
-      7402
+      7761,
+      6678,
+      6181,
+      6924,
+      7455,
+      7511
      ],
      "weekly_last8": [
-      1214,
-      1852,
-      2882,
-      1371,
-      1662,
-      1643,
-      1987,
-      1488
+      1596,
+      1438,
+      3223,
+      1504,
+      1385,
+      1638,
+      1654,
+      2001
      ],
-     "last7_vs_prev4w": -0.375,
+     "last7_vs_prev4w": -0.154,
      "verdict": "steady",
-     "vs_base": 0.027,
-     "mom": 0.079,
-     "prev_mom": 0.061
+     "vs_base": 0.106,
+     "mom": 0.162,
+     "prev_mom": 0.08
     }
    },
    "trends": {
     "labubu": {
      "status": "ok",
      "weekly_last12": [
-      15,
+      13,
+      13,
       13,
       14,
       14,
-      15,
       12,
       12,
-      13,
+      11,
       13,
       12,
       13,
-      15
+      13
      ],
-     "last4_avg": 13.2,
-     "prev12_avg": 14.0,
-     "last4_vs_prev12": -0.054,
+     "last4_avg": 12.8,
+     "prev12_avg": 13.2,
+     "last4_vs_prev12": -0.038,
      "pct_of_12m_peak": 13
     }
    },
@@ -678,51 +678,51 @@
     "Matcha": {
      "status": "ok",
      "windows_28d": [
-      38472,
-      46335,
-      56193,
-      60089,
-      60038,
-      65115
+      37791,
+      44573,
+      54169,
+      60220,
+      59277,
+      66556
      ],
      "weekly_last8": [
-      7897,
-      10112,
-      10107,
-      10356,
-      12478,
-      10185,
-      11342,
-      12330
+      8191,
+      9405,
+      10062,
+      10133,
+      10718,
+      12129,
+      10232,
+      11494
      ],
-     "last7_vs_prev4w": -0.266,
+     "last7_vs_prev4w": -0.187,
      "verdict": "decelerating",
-     "vs_base": -0.363,
-     "mom": -0.17,
-     "prev_mom": -0.175
+     "vs_base": -0.371,
+     "mom": -0.152,
+     "prev_mom": -0.177
     }
    },
    "trends": {
     "matcha": {
      "status": "ok",
      "weekly_last12": [
-      77,
-      71,
-      66,
+      82,
+      73,
+      70,
       69,
-      61,
-      64,
-      67,
-      63,
       66,
-      61,
-      64,
-      70
+      66,
+      68,
+      63,
+      70,
+      66,
+      65,
+      69
      ],
-     "last4_avg": 65.2,
-     "prev12_avg": 75.0,
-     "last4_vs_prev12": -0.13,
-     "pct_of_12m_peak": 65
+     "last4_avg": 67.5,
+     "prev12_avg": 77.7,
+     "last4_vs_prev12": -0.131,
+     "pct_of_12m_peak": 68
     }
    },
    "reddit": {}
@@ -734,22 +734,22 @@
      "status": "ok",
      "weekly_last12": [
       27,
-      26,
-      20,
-      20,
-      25,
-      22,
-      25,
-      28,
-      24,
       23,
+      20,
+      20,
+      24,
+      22,
+      24,
+      27,
+      24,
+      22,
       21,
-      21
+      16
      ],
-     "last4_avg": 22.2,
-     "prev12_avg": 29.3,
-     "last4_vs_prev12": -0.241,
-     "pct_of_12m_peak": 22
+     "last4_avg": 20.8,
+     "prev12_avg": 28.9,
+     "last4_vs_prev12": -0.282,
+     "pct_of_12m_peak": 21
     }
    },
    "reddit": {}
@@ -758,106 +758,92 @@
  "wiki_risers": {
   "new_entrants": [
    {
-    "article": "Killing_of_Jacky_Jie_Cai_Liang",
-    "views_7d": 950034,
+    "article": "Lee_Majors",
+    "views_7d": 1320816,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Eamonn_Holmes",
-    "views_7d": 650665,
+    "article": "Ah_Meng",
+    "views_7d": 653061,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Don_McLean",
-    "views_7d": 585522,
+    "article": "Deen_Castronovo",
+    "views_7d": 405241,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Frank_Miller",
-    "views_7d": 475409,
+    "article": "G20",
+    "views_7d": 337543,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Primitive_accumulation",
-    "views_7d": 434623,
+    "article": "2026_Milwaukee_Islamic_Dawa_Center_shooting",
+    "views_7d": 222041,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Alan_Jackson",
-    "views_7d": 332151,
+    "article": "Paul_Martin",
+    "views_7d": 197111,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Nicky_Hilton",
-    "views_7d": 253083,
+    "article": "Raoni_Metuktire",
+    "views_7d": 189631,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Kevin_Godley",
-    "views_7d": 218552,
+    "article": "Diego_Lopes_(fighter)",
+    "views_7d": 186665,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Harry_McKirdy",
-    "views_7d": 198583,
+    "article": "Library_Genesis",
+    "views_7d": 184082,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Presley_Gerber",
-    "views_7d": 196759,
+    "article": "2026_Milwaukee_mosque_shooting",
+    "views_7d": 182783,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "Sonic_the_Hedgehog_4_(film)",
-    "views_7d": 172662,
+    "article": "Karen_Velez",
+    "views_7d": 178630,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "XXXX",
-    "views_7d": 169083,
+    "article": "2026_G20_Miami_summit",
+    "views_7d": 172279,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
    },
    {
-    "article": "James_Rothschild",
-    "views_7d": 169018,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "2025_Pahalgam_attack",
-    "views_7d": 164967,
-    "avg_week_prior": 0,
-    "ratio": null,
-    "new_in_top": true
-   },
-   {
-    "article": "Punch_(monkey)",
-    "views_7d": 164041,
+    "article": "Secret_Wars",
+    "views_7d": 165180,
     "avg_week_prior": 0,
     "ratio": null,
     "new_in_top": true
@@ -865,186 +851,181 @@
   ],
   "biggest_jumps": [
    {
-    "article": "Anthony_Joshua",
-    "views_7d": 258441,
-    "avg_week_prior": 4049,
-    "ratio": 63.83,
+    "article": "Harvest_now,_decrypt_later",
+    "views_7d": 236393,
+    "avg_week_prior": 2027,
+    "ratio": 116.62,
     "new_in_top": false
    },
    {
-    "article": "Mel_Brooks",
-    "views_7d": 125796,
-    "avg_week_prior": 2190,
-    "ratio": 57.45,
+    "article": "Farrah_Fawcett",
+    "views_7d": 222477,
+    "avg_week_prior": 2342,
+    "ratio": 94.97,
     "new_in_top": false
    },
    {
-    "article": "The_Game_Awards_2026",
-    "views_7d": 489160,
-    "avg_week_prior": 10286,
-    "ratio": 47.55,
+    "article": "Proxies_(2026_film)",
+    "views_7d": 140357,
+    "avg_week_prior": 1922,
+    "ratio": 73.04,
     "new_in_top": false
    },
    {
-    "article": "Vithabai_Narayangaonkar",
-    "views_7d": 152724,
-    "avg_week_prior": 3397,
-    "ratio": 44.96,
+    "article": "Giorgia_Meloni",
+    "views_7d": 114695,
+    "avg_week_prior": 1973,
+    "ratio": 58.12,
     "new_in_top": false
    },
    {
-    "article": "Knesset",
-    "views_7d": 104945,
-    "avg_week_prior": 2476,
-    "ratio": 42.39,
+    "article": "Bucky_Irving",
+    "views_7d": 279299,
+    "avg_week_prior": 5327,
+    "ratio": 52.43,
     "new_in_top": false
    },
    {
-    "article": "Benito_Mussolini",
-    "views_7d": 77347,
-    "avg_week_prior": 2012,
-    "ratio": 38.44,
+    "article": "Lee_Pace",
+    "views_7d": 108065,
+    "avg_week_prior": 2153,
+    "ratio": 50.19,
     "new_in_top": false
    },
    {
-    "article": "Jesse_Eisenberg",
-    "views_7d": 171669,
-    "avg_week_prior": 4592,
-    "ratio": 37.38,
+    "article": "Alex_Pereira",
+    "views_7d": 118911,
+    "avg_week_prior": 2654,
+    "ratio": 44.81,
     "new_in_top": false
    },
    {
-    "article": "Sinéad_O'Connor",
-    "views_7d": 66893,
-    "avg_week_prior": 1844,
-    "ratio": 36.27,
+    "article": "Gotye",
+    "views_7d": 89444,
+    "avg_week_prior": 2114,
+    "ratio": 42.3,
     "new_in_top": false
    },
    {
-    "article": "Godzilla_x_Kong:_Supernova",
-    "views_7d": 144034,
-    "avg_week_prior": 4751,
-    "ratio": 30.32,
+    "article": "Paul_Rudd",
+    "views_7d": 97160,
+    "avg_week_prior": 2470,
+    "ratio": 39.34,
     "new_in_top": false
    },
    {
-    "article": "Dune_(franchise)",
-    "views_7d": 54449,
-    "avg_week_prior": 1845,
-    "ratio": 29.52,
+    "article": "Practical_Magic_2",
+    "views_7d": 103299,
+    "avg_week_prior": 2723,
+    "ratio": 37.93,
     "new_in_top": false
    },
    {
-    "article": "Luigi_Mangione",
-    "views_7d": 89047,
-    "avg_week_prior": 3081,
-    "ratio": 28.9,
+    "article": "Batman:_Knightfall_(film)",
+    "views_7d": 86773,
+    "avg_week_prior": 2313,
+    "ratio": 37.52,
     "new_in_top": false
    },
    {
-    "article": "Gukesh_Dommaraju",
-    "views_7d": 59356,
-    "avg_week_prior": 2128,
-    "ratio": 27.9,
+    "article": "Azealia_Banks",
+    "views_7d": 89589,
+    "avg_week_prior": 2536,
+    "ratio": 35.33,
     "new_in_top": false
    },
    {
-    "article": "The_Land_of_Nod_(film)",
-    "views_7d": 69148,
-    "avg_week_prior": 2481,
-    "ratio": 27.87,
+    "article": "Only_Murders_in_the_Building_season_6",
+    "views_7d": 78733,
+    "avg_week_prior": 2234,
+    "ratio": 35.25,
     "new_in_top": false
    },
    {
-    "article": "Patsy_Ramsey",
-    "views_7d": 109716,
-    "avg_week_prior": 4497,
-    "ratio": 24.4,
+    "article": "Jake_Lang",
+    "views_7d": 246928,
+    "avg_week_prior": 7209,
+    "ratio": 34.25,
     "new_in_top": false
    },
    {
-    "article": "Mike_McDaniel",
-    "views_7d": 78008,
-    "avg_week_prior": 3204,
-    "ratio": 24.35,
+    "article": "Wyatt_Russell",
+    "views_7d": 79190,
+    "avg_week_prior": 2407,
+    "ratio": 32.9,
     "new_in_top": false
    },
    {
-    "article": "FitGirl_Repacks",
-    "views_7d": 44789,
-    "avg_week_prior": 1994,
-    "ratio": 22.47,
+    "article": "Malcolm_McRae",
+    "views_7d": 73436,
+    "avg_week_prior": 2252,
+    "ratio": 32.6,
     "new_in_top": false
    },
    {
-    "article": "Lily-Rose_Depp",
-    "views_7d": 43845,
-    "avg_week_prior": 2026,
-    "ratio": 21.64,
+    "article": "Ryan_O'Neal",
+    "views_7d": 55716,
+    "avg_week_prior": 1798,
+    "ratio": 30.99,
     "new_in_top": false
    },
    {
-    "article": "Kedon_Slovis",
-    "views_7d": 135853,
-    "avg_week_prior": 6619,
-    "ratio": 20.52,
+    "article": "Ujjwal_Nikam",
+    "views_7d": 242445,
+    "avg_week_prior": 8016,
+    "ratio": 30.25,
     "new_in_top": false
    },
    {
-    "article": "Michael_McDonald_(musician)",
-    "views_7d": 39935,
-    "avg_week_prior": 1946,
-    "ratio": 20.52,
+    "article": "Bad_Day_(2026_film)",
+    "views_7d": 167138,
+    "avg_week_prior": 5601,
+    "ratio": 29.84,
     "new_in_top": false
    },
    {
-    "article": "Yashar_(political_party)",
-    "views_7d": 155256,
-    "avg_week_prior": 8056,
-    "ratio": 19.27,
+    "article": "Sandra_Hüller",
+    "views_7d": 56972,
+    "avg_week_prior": 1958,
+    "ratio": 29.09,
     "new_in_top": false
    },
    {
-    "article": "Tarek_El_Moussa",
-    "views_7d": 49715,
-    "avg_week_prior": 2617,
-    "ratio": 19.0,
+    "article": "Martin_Bakole",
+    "views_7d": 281903,
+    "avg_week_prior": 9882,
+    "ratio": 28.53,
     "new_in_top": false
    },
    {
-    "article": "Marlyne_Barrett",
-    "views_7d": 443781,
-    "avg_week_prior": 24944,
-    "ratio": 17.79,
+    "article": "Ida_Brooke",
+    "views_7d": 64437,
+    "avg_week_prior": 2298,
+    "ratio": 28.05,
     "new_in_top": false
    },
    {
-    "article": "Dune_Messiah",
-    "views_7d": 33393,
-    "avg_week_prior": 1880,
-    "ratio": 17.76,
+    "article": "Tantara_(TV_series)",
+    "views_7d": 89228,
+    "avg_week_prior": 3228,
+    "ratio": 27.64,
     "new_in_top": false
    },
    {
-    "article": "Judd_Trump",
-    "views_7d": 43942,
-    "avg_week_prior": 2494,
-    "ratio": 17.62,
+    "article": "Joseph_Parker",
+    "views_7d": 52692,
+    "avg_week_prior": 2088,
+    "ratio": 25.24,
     "new_in_top": false
    },
    {
-    "article": "Spider-Man:_Across_the_Spider-Verse",
-    "views_7d": 40567,
-    "avg_week_prior": 2312,
-    "ratio": 17.55,
+    "article": "Asa_Tribe",
+    "views_7d": 95191,
+    "avg_week_prior": 3792,
+    "ratio": 25.1,
     "new_in_top": false
    }
   ]
  },
- "errors": [
-  {
-   "where": "wiki_top 2026-12-12",
-   "error": "404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/12"
-  }
- ]
+ "errors": []
 }
